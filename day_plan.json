@@ -1,0 +1,32 @@
+[
+    {
+        "task": "Morning09:00 AM \u2192 Wake up + Morning routine09:30 AM \u2192 Breakfast10:00 AM \u2192 Study Python / Coding practice",
+        "time": "09:00 AM",
+        "priority": "high",
+        "done": false
+    },
+    {
+        "task": "12:00 PM \u2192 University lectures / assignments",
+        "time": "02:00 PM \u2192 Lunch break",
+        "priority": "high",
+        "done": false
+    },
+    {
+        "task": "12:00 PM \u2192 University lectures / assignments",
+        "time": "02:00 PM \u2192 Lunch break",
+        "priority": "",
+        "done": false
+    },
+    {
+        "task": "",
+        "time": "",
+        "priority": "",
+        "done": true
+    },
+    {
+        "task": "morning breakfast,quiz prep",
+        "time": "08:00 AM",
+        "priority": "High",
+        "done": false
+    }
+]
